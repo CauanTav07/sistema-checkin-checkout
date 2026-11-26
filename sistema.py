@@ -4,7 +4,7 @@ def fazer_checkin(registros, nome):
     if not nome or registros.get(nome) == "dentro":
         return False
 
-    registros[nome] = "dentro"
+    registros[nome] = "fora"
     return True
 
 
